@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thermal-stencil-tiler"
+version = "0.2.0"
+description = "True-size 300 DPI 1-bit mirrored tattoo thermal stencil generator, 0.2px SEDF line-weight adjuster, 4-color shading map, and multi-page tiled PDF printer"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "opencv-python>=4.8",
+    "Pillow>=10.0",
+    "reportlab>=4.0",
+]
+
+[project.scripts]
+thermal-stencil-tiler = "thermal_tiler.cli:main"
